@@ -46,21 +46,27 @@ void loop() {
   float temperatureInFreedomUnits = celsiusTofahrenheit(currentRoomTemperature);
 
   // This section prints the experimental values in the specified format.
-  Serial.print("ADC: ");
+  // Serial.print("ADC: ");
+  // Serial.print(rawADCValue);
+  // Serial.print(" | ");
+  // Serial.print("Voltage A0: ");
+  // Serial.print(Voltage_A0, 3);
+  // Serial.print(" V | ");
+  // Serial.print("Current Thermistor Resistance: ");
+  // Serial.print(currentThermistorResistance, 2);
+  // Serial.print(" Ohms | ");
+  // Serial.print("Current Room Temperature (F): ");
+  // Serial.print(temperatureInFreedomUnits, 2);
+  // Serial.print(" degrees fahrenheit | ");
+  // Serial.print("Current Room Temperature (C): ");
   Serial.print(rawADCValue);
-  Serial.print(" | ");
-  Serial.print("Voltage A0: ");
-  Serial.print(Voltage_A0, 3);
-  Serial.print(" V | ");
-  Serial.print("Current Thermistor Resistance: ");
-  Serial.print(currentThermistorResistance, 2);
-  Serial.print(" Ohms | ");
-  Serial.print("Current Room Temperature (F): ");
-  Serial.print(temperatureInFreedomUnits, 2);
-  Serial.print(" degrees fahrenheit.");
+  Serial.print(",");
+  Serial.print(currentRoomTemperature, 2);
   Serial.println();
+  // Serial.print(" degrees celsius.");
+  // Serial.println();
 
-  // Sampling interval: twice a second. 2 Hz.
-  delay(500);
+  // Sampling interval once every 5 seconds.
+  delay(5000);
 }
 
