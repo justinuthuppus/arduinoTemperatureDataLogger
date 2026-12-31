@@ -20,7 +20,7 @@ Welcome! This will be my running documentation for my temperature data logger pr
 | Communication               | USB serial              |
 | Data storage                | CSV                     |
 | Visualization               | Temperature versus time |
-| Provisional accuracy target | ±1°C                    |
+| Provisional accuracy target | ±1.5°C                  |
 | Power source                | USB                     |
 |                             |                         |
 

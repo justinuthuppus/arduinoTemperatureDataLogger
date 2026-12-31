@@ -14,7 +14,7 @@ There are 5 main sources of error in our temperature reading. These are those er
 **Worst Case Hot Error: .9048°C**
 **Worst Case Cold Error: .5923°C**
 
-So the accuracy of the temperature logger is roughly at max 1.5°C.
+I can use a max error tolerance of 1.5°C to account for the missing error contribution from the Beta and the Board ADC error.
 
 Sources of error that are not included
 - Potential Board ADC error
