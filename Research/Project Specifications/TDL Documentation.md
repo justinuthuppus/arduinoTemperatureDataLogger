@@ -9,20 +9,20 @@ Welcome! This will be my running documentation for my temperature data logger pr
 
 **2\. System Requirements**
 
-| Requirement                 | Specification           |
-| --------------------------- | ----------------------- |
-| Measured quantity           | Ambient temperature     |
-| Measurement unit            | Degrees Celsius         |
-| Operating range             | 15–40°C                 |
-| Sampling interval           | 5 seconds               |
-| Minimum recording duration  | 30 minutes              |
-| Expected measurements       | 360                     |
-| Communication               | USB serial              |
-| Data storage                | CSV                     |
-| Visualization               | Temperature versus time |
-| Provisional accuracy target | ±1.5°C                  |
-| Power source                | USB                     |
-|                             |                         |
+| Requirement                 | Specification           | Requirement Met?                      |
+| --------------------------- | ----------------------- | ------------------------------------- |
+| Measured quantity           | Ambient temperature     | Yes                                   |
+| Measurement unit            | Degrees Celsius         | Yes                                   |
+| Operating range             | 15–40°C                 | Yes                                   |
+| Sampling interval           | 5 seconds               | Yes                                   |
+| Minimum recording duration  | 30 minutes              | Yes                                   |
+| Expected measurements       | 360                     | Yes                                   |
+| Communication               | USB serial              | Yes                                   |
+| Data storage                | CSV                     | Yes                                   |
+| Visualization               | Temperature versus time | Yes                                   |
+| Provisional accuracy target | ±1.5°C                  | Yes, but not validated experimentally |
+| Power source                | USB                     | Yes                                   |
+|                             |                         |                                       |
 
 **3\. Project Components**
 - ELEGOO Mega 2560 microcontroller board
