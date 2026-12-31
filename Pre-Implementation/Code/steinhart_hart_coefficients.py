@@ -89,6 +89,6 @@ print(f'The max error in our model is {max_error} degrees celsius, and it occurs
 print(f'The mean absolute error is {mean_error} degrees celsius.')
 print(f'The Steinhart-Hart Coefficients are A = {A}, B = {B}, and C = {C}.')
 
-print(SteinhartHartTemperatureCalculationCelsius(A, B, C, 11333.333))
+print(SteinhartHartTemperatureCalculationCelsius(A, B, C, 15793.451))
 
 

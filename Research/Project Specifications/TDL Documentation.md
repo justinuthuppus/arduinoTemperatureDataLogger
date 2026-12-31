@@ -22,6 +22,7 @@ Welcome! This will be my running documentation for my temperature data logger pr
 | Visualization               | Temperature versus time |
 | Provisional accuracy target | ±1°C                    |
 | Power source                | USB                     |
+|                             |                         |
 
 **3\. Project Components**
 - ELEGOO Mega 2560 microcontroller board
