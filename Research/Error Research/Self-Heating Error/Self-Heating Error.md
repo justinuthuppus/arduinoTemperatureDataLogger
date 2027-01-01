@@ -17,7 +17,7 @@ $$
 $$
 The critical point of this function for our setup occurs at a thermistor resistance of 10kΩ. We can plot the graph in Desmos and be sure that the critical point is a maximum on the parent function. We can see that the derivative is positive before the critical point and negative after. According to the first derivative test, this occurs at a maximum on the original function.
 
-![[Pasted image 20261231122824.png]]
+![Plot of the self-heating error derivative](Pasted%20image%2020261231122824.png)
 
 Next I checked the boundaries of my range as well. The thermistor resistance at 15°C is 15.731kΩ. The self-heating error for this is ~0.297°C. The thermistor resistance at 40°C is 5.3146kΩ. The self-heating error for this is ~0.283°C. We can see that the maximum self-heating error in the operating range for my ambient temperature sensor is 0.3125°C which occurs at 25°C.
 

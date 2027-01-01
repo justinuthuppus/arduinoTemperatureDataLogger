@@ -1,4 +1,4 @@
-![[Circuit.png]]
+![Photo of the breadboard circuit](Circuit.png)
 
 **Description:**
 The 5V pin from the Arduino is connected to the red power rail. The GND pin is connected to the blue power rail. I chose the second GND pin the one furthest from the 5V. Next we have a red jumper wire from the red power rail to e5. The 10k resistors first lead is connected to c5, and its second lead is connected to c12. The thermistors first lead is connected to b12 and a yellow jumper wire from A0 to a12 is connected. The thermistors second lead is connected to b15. A black jumper wire is connected from the ground power rail to e15. Thats the whole circuit so far.
