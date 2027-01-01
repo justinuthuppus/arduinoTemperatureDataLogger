@@ -1,6 +1,6 @@
 # Arduino Temperature Data Logger
 **Purpose:**
-This is a device I built that pairs a thermistor in a voltage divider configuration to calculate the ambient temperature of its surroundings. I recorded a 30 minute stream of ambient temperature data with 360 recordings of temperature in the room with a device that has a maximum calculated error of ±0.9°C.
+This is a device I built that pairs a thermistor in a voltage divider configuration to calculate the ambient temperature of its surroundings. I recorded a 30 minute stream of ambient temperature data with 360 recordings of temperature in the room with a device with a calculated worst-case error of +0.90/−0.59°C and an estimated limit of ±1.5°C.
 
 **System Breakdown:**
 Essentially, the voltage of the middle branch of the voltage divider is transferred as an analog input into an ATmega2560 board where it is digitized, converted into a thermistor resistance, run through the Steinhart-Hart equation which calculates a temperature from the thermistor resistance.
