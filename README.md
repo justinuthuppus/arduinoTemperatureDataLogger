@@ -74,3 +74,6 @@ Running this project on your own side will be a little complicated because not o
 
 ## **What I would do next:**
 This project is completed for now but there are extensions I would consider taking. The main one would probably be to experimentally verify the accuracy of the temperature sensor. I would need some kind of temperature recording device that is more accurate than my claim of ±1.5°C so I can verify that my aTDL device records in a reasonable range of the verified temperature.
+
+## **Notes for Myself:**
+This project took roughly 25 hours. Getting through the initial research took very long, but I really enjoyed building the circuit. Connecting the microcontroller to my laptop. Working with the Arduino IDE. Writing and compiling C++ code with Arduino functions to program the board for specific functionality. Writing Python software to take Serial Monitor output using pySerial, translate that output and write it into a CSV which then I used another Python program to plot that CSV data using MatPlotLib and pandas. 
