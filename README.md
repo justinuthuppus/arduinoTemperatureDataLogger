@@ -1,6 +1,6 @@
 # Arduino Temperature Data Logger
 **Purpose:**
-This is a device I built that pairs a thermistor in a voltage divider configuration to calculate the ambient temperature of its surroundings. I recorded a 30 minute stream of ambient temperature data with 360 recordings of temperature in the room with a device that has a maximum calculated error of ±1.5°C.
+This is a device I built that pairs a thermistor in a voltage divider configuration to calculate the ambient temperature of its surroundings. I recorded a 30 minute stream of ambient temperature data with 360 recordings of temperature in the room with a device that has a maximum calculated error of ±0.9°C.
 
 **System Breakdown:**
 Essentially, the voltage of the middle branch of the voltage divider is transferred as an analog input into an ATmega2560 board where it is digitized, converted into a thermistor resistance, run through the Steinhart-Hart equation which calculates a temperature from the thermistor resistance.
@@ -9,7 +9,7 @@ Essentially, the voltage of the middle branch of the voltage divider is transfer
 ![This is a plot of experimentally collected temperature data as a function of time.](Implementation/Software/Data/TemperaturevsTime.png)
 
 **Plot Breakdown:**
-We see that in the plot above that the measurements vary in steps of ~.09°C. This matches the exact calculated variation according to error for the ADC at temperatures near 25°C. Since during the experimental conditions there was a negligible temperature change happening the only temperature variation is due to noise. But we still see that over the 30 minutes, the temperature increases gradually. This is not noise!
+We see that in the plot above that the measurements vary in steps of ~.09°C. This matches the exact calculated variation according to error for the ADC at temperatures near 25°C. But we still see that over the 30 minutes, the temperature increases gradually. This is not noise!
 
 ## **How the aTDL works:**
 
@@ -67,7 +67,7 @@ The hot errors include errors that overestimate the temperatures, all of the plu
 Running this project on your own side will be a little complicated because not only will you need the software, but also you will need to build the circuit to match my configuration or you might need to modify the firmware. 
 1. Follow the KiCad Schematic in Pre-Implementation/KiCadDesign/KiCadDesign.pdf and build out the circuit on a breadboard
 2. Once you have the circuit be sure to plug the analog input pin to A0, and plug in your board to a laptop.
-3. Download the arduino code, I use MacOS so windows might have slight differences. You can compile the code, and uncomment the print statements to test it on your own serial monitor. ONLY UNCOMMENT TO TEST, COMMENT OUT THE PRINT STATEMENTS AFTER TESTING!
+3. Download the arduino code, I use MacOS so windows might have slight differences. You can compile the code, and uncomment the print statements to test it on your own serial monitor. ONLY UNCOMMENT TO TEST, RE-COMMENT THE PREVIOUSLY COMMENTED PRINT STATEMENTS AFTER TESTING!
 4. Once the circuit is behaving properly, you can optionally download the Python file that saves the output to a CSV file. You can only use one serial monitor at a time, and you might have to download the libraries my code uses such as pyserial, MatPlotLib, pandas, etc. Be sure to look at the source file. You will have to change the parameters in the code, such as PORT to the port you connected your board to.
 5. Once you have the CSV file from your experimental test, you can optionally download the code to graph the results. Be sure to save the test file and run the code while in the directory of the data! You will need to change the name of the data file to be read in the graphing.py code. You need to match the name to the variable defined in the code.      
 6. Watch and have fun! You can try validating the temperature of your space with some experimental design steps.
